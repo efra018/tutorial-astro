@@ -1,24 +1,44 @@
-
 ---
 const pageTitle = "Sobre mi";
+
+
+const identity = {
+  firstName : "Sarah",
+  country : "Canada",
+  ocupation: "Escritor tecnico",
+  hobbies: ["fotografía", "observacion de aves", "peñarol"],
+}
+
+const skills = ["HTML", "css", "JavaScript", "React", "Astro"];
 ---
 
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
     <title>{pageTitle}</title>
-	</head>
-	<body>
+  </head>
+  <body>
     <a href="/">Inicio</a>
     <a href="/about/">Sobre mi</a>
     <a href="/blog/">Mi blog</a>
-		<h1>Sobre mi</h1>
+    <h1>{pageTitle}</h1>
     <h2>... !y mi nuevo sitio Astro!</h2>
-    <p>Estoy trabajando en el tutorial introductorio de Astro. Esta es la segunda pagina</p>
-    <p>Este sitio se irá actualizando a medida que vaya completando mas partes del tutorial</p>
-	</body>
+    <p>
+      Estoy trabajando en el tutorial introductorio de Astro. Esta es la segunda
+      pagina
+    </p>
+    <p>
+      Este sitio se irá actualizando a medida que vaya completando mas partes
+      del tutorial
+    </p>
+    <p>He aqui algunos datos sobre mi:</p>
+    <ul>
+      <li>Me Llamo {identity.firstName}</li>
+      <li>Vivo en {identity.country} y trabajo como {identity.ocupation}</li>
+    </ul>
+  </body>
 </html>
